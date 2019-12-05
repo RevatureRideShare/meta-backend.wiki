@@ -1,5 +1,3 @@
-# Here's the Ecosystem for this project!
-
 # Architecture for backend services are:
 
 ##  User Service
