@@ -5,9 +5,11 @@ User Service
 Admin Service
 * [**Admin Service Wiki**](https://github.com/RevatureRideShare/admin-service/wiki)
 Location Service
-*[**Location Service Wiki**](https://github.com/RevatureRideShare/location-service/wiki)
+* [**Location Service Wiki**](https://github.com/RevatureRideShare/location-service/wiki)
 Security Service
 * [**Security Service Wiki**](https://github.com/RevatureRideShare/security-service/wiki)
+AMQ
+* [**AMQ Wiki**](https://github.com/RevatureRideShare/amq/wiki)
 
 
 Backend Infrastructure includes:
@@ -19,4 +21,4 @@ Spring Cloud Gateway
 Hystrix Dashboard
 [**Hystrix Dashboard Wiki**](https://github.com/RevatureRideShare/hystrix-dashboard/wiki)
 Eureka
-* [Eureka Wiki](https://github.com/RevatureRideShare/discovery/wiki)
+* [**Eureka Wiki**](https://github.com/RevatureRideShare/discovery/wiki)
